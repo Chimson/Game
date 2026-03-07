@@ -1,0 +1,14 @@
+Vulkan Info
+  Vulkan is a pure C graphics and compute API
+  I installed Vulkan SDK, which talks to MacOS Metal Graphics
+    through MoltenVK
+  PATH variables need setup by running:
+    % source ~/VulkanSDK/1.4.341.0/setup-env.sh
+      need to add to .zshrc
+  I did download the vulkan samples and built them to test it
+    needed to download cmake, did it through brew
+    its a whole thing: all the info for building and running 
+      this is inKhronosGroup github
+    in Vulkan_Samples root folder, is one example:
+      $ ./build/mac/app/bin/Release/arm64/vulkan_samples sample swapchain_images
+    WORKED
